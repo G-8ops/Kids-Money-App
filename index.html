@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#58b9ef">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="小小記帳本">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>小小記帳本</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="title-row">
+        <h1><span aria-hidden="true">🐷</span> 小小記帳本</h1>
+        <button id="helpButton" class="icon-button" aria-label="使用說明">?</button>
+      </div>
+      <p class="balance-label">我的存款</p>
+      <p class="balance"><span id="balance">0</span><small>元</small></p>
+      <p class="offline-note" id="networkStatus">資料儲存在這台裝置</p>
+    </header>
+
+    <section class="content">
+      <button id="taskButton" class="task-button">
+        <span class="task-icon" aria-hidden="true">✓</span>
+        <span><strong>完成今日任務💪🏻🏆</strong><small>獲得 3 顆星星</small></span>
+      </button>
+
+      <section class="card stars-card" aria-labelledby="starsTitle">
+        <div class="section-heading">
+          <h2 id="starsTitle">⭐ 我的星星</h2>
+          <span id="points" class="badge">0 顆</span>
+        </div>
+        <div id="starGrid" class="star-grid" aria-label="星星進度"></div>
+        <button id="redeemButton" class="redeem-button" disabled>集滿 10 顆可換 20 元</button>
+      </section>
+
+      <section class="card spend-card" aria-labelledby="spendTitle">
+        <h2 id="spendTitle">➖ 花掉零用錢</h2>
+        <form id="spendForm">
+          <div class="form-row">
+            <input id="spendDescription" maxlength="30" autocomplete="off" placeholder="買了什麼？（選填）" aria-label="花費項目">
+            <input id="spendAmount" type="number" inputmode="numeric" min="1" step="1" placeholder="金額" aria-label="花費金額">
+          </div>
+          <button class="secondary-button" type="submit">記下花費</button>
+        </form>
+      </section>
+
+      <section class="card income-card" aria-labelledby="incomeTitle">
+        <h2 id="incomeTitle">➕ 存入零用錢</h2>
+        <form id="incomeForm">
+          <div class="form-row">
+            <input id="incomeDescription" maxlength="30" autocomplete="off" placeholder="從哪裡得到？（選填）" aria-label="收入來源">
+            <input id="incomeAmount" type="number" inputmode="numeric" min="1" step="1" placeholder="金額" aria-label="收入金額">
+          </div>
+          <button class="secondary-button" type="submit">存入帳本</button>
+        </form>
+      </section>
+
+      <section class="history-section" aria-labelledby="historyTitle">
+        <div class="section-heading history-heading">
+          <h2 id="historyTitle">最近的記錄</h2>
+          <button id="clearButton" class="text-button">清除全部</button>
+        </div>
+        <p id="emptyState" class="empty-state">還沒有記錄，從存入零用錢開始吧！</p>
+        <ul id="history" class="history-list" aria-live="polite"></ul>
+      </section>
+    </section>
+    <footer class="credit">Designed by Grace Chang</footer>
+  </main>
+
+  <dialog id="helpDialog">
+    <section class="dialog-content">
+      <button class="dialog-close" data-close-dialog aria-label="關閉說明">×</button>
+      <h2>使用與安裝</h2>
+      <ol>
+        <li>「存入零用錢」可建立第一筆存款。</li>
+        <li>完成好事可得 3 顆星；10 顆可兌換 20 元。</li>
+        <li>花錢或收入會自動儲存在此 iPhone，離線也能記帳。</li>
+        <li>在 iPhone Safari 開啟網站後，點分享按鈕，再選「加入主畫面」。</li>
+      </ol>
+      <p class="dialog-tip">提醒：清除瀏覽資料或移除網站資料會一併刪除帳本，建議家長定期截圖保存。</p>
+    </section>
+  </dialog>
+
+  <template id="recordTemplate">
+    <li class="record">
+      <div class="record-main"><strong class="record-description"></strong><time></time></div>
+      <div class="record-amount"></div>
+      <button class="delete-button" title="刪除此筆記錄" aria-label="刪除此筆記錄">×</button>
+    </li>
+  </template>
+  <script src="app.js"></script>
+</body>
+</html>

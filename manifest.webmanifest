@@ -1,0 +1,12 @@
+{
+  "name": "小小記帳本",
+  "short_name": "小小記帳本",
+  "description": "孩子可離線使用的零用錢記帳本",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eaf7ff",
+  "theme_color": "#58b9ef",
+  "icons": [
+    { "src": "icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

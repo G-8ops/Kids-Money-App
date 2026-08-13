@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><linearGradient id="sky" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#82d9ff"/><stop offset="1" stop-color="#3da9e7"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <circle cx="256" cy="259" r="153" fill="#ff9c9f"/>
+  <path d="M129 195c-39-13-62-37-55-68 37-1 66 15 81 42M383 195c39-13 62-37 55-68-37-1-66 15-81 42" fill="#ff9c9f" stroke="#c95f72" stroke-width="15" stroke-linecap="round"/>
+  <path d="M114 263h-40c-18 0-26 24-11 35l43 31M398 263h40c18 0 26 24 11 35l-43 31" fill="none" stroke="#c95f72" stroke-width="17" stroke-linecap="round"/>
+  <ellipse cx="203" cy="242" rx="16" ry="20" fill="#563e54"/><ellipse cx="309" cy="242" rx="16" ry="20" fill="#563e54"/>
+  <ellipse cx="256" cy="288" rx="34" ry="26" fill="#d46177"/><path d="M230 319c12 22 40 22 52 0" fill="none" stroke="#c95f72" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="163" cy="289" r="16" fill="#ffbdbe"/><circle cx="349" cy="289" r="16" fill="#ffbdbe"/>
+  <path d="M207 127l17 37 39 4-30 26 9 39-35-20-35 20 9-39-30-26 39-4z" fill="#ffd84d" stroke="#e5a928" stroke-width="9" stroke-linejoin="round"/>
+</svg>
