@@ -15,10 +15,10 @@ const emptyStateEl = $("#emptyState");
 function loadRecords() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    return Array.isArray(saved) ? saved : [createRecord("initial", "設定初始存款", 2636)];
+    return Array.isArray(saved) ? saved : [];
   } catch {
     // 保留原始設計的初始存款；第一次開啟後可直接開始記帳。
-    return [createRecord("initial", "設定初始存款", 2636)];
+    return [];
   }
 }
 
