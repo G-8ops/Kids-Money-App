@@ -1,11 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs><linearGradient id="sky" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#82d9ff"/><stop offset="1" stop-color="#3da9e7"/></linearGradient></defs>
-  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
-  <circle cx="256" cy="259" r="153" fill="#ff9c9f"/>
-  <path d="M129 195c-39-13-62-37-55-68 37-1 66 15 81 42M383 195c39-13 62-37 55-68-37-1-66 15-81 42" fill="#ff9c9f" stroke="#c95f72" stroke-width="15" stroke-linecap="round"/>
-  <path d="M114 263h-40c-18 0-26 24-11 35l43 31M398 263h40c18 0 26 24 11 35l-43 31" fill="none" stroke="#c95f72" stroke-width="17" stroke-linecap="round"/>
-  <ellipse cx="203" cy="242" rx="16" ry="20" fill="#563e54"/><ellipse cx="309" cy="242" rx="16" ry="20" fill="#563e54"/>
-  <ellipse cx="256" cy="288" rx="34" ry="26" fill="#d46177"/><path d="M230 319c12 22 40 22 52 0" fill="none" stroke="#c95f72" stroke-width="13" stroke-linecap="round"/>
-  <circle cx="163" cy="289" r="16" fill="#ffbdbe"/><circle cx="349" cy="289" r="16" fill="#ffbdbe"/>
-  <path d="M207 127l17 37 39 4-30 26 9 39-35-20-35 20 9-39-30-26 39-4z" fill="#ffd84d" stroke="#e5a928" stroke-width="9" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">小豬存存｜兒童記帳 App 圖示</title>
+<desc id="desc">深青綠圓角底色上，一隻粉嫩的小豬撲滿露出微笑，額頭上方有一枚帶星星的金幣，象徵快樂累積每一筆儲蓄。</desc>
+<defs>
+<linearGradient id="bg" x1="130" y1="50" x2="850" y2="1024" gradientUnits="userSpaceOnUse"><stop stop-color="#167C78"/><stop offset="1" stop-color="#095B61"/></linearGradient>
+<linearGradient id="pig" x1="320" y1="365" x2="665" y2="790" gradientUnits="userSpaceOnUse"><stop stop-color="#FFD2CB"/><stop offset="1" stop-color="#FF9FAD"/></linearGradient>
+<linearGradient id="gold" x1="460" y1="158" x2="565" y2="325" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE8A0"/><stop offset="1" stop-color="#FFBF4E"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+<circle cx="512" cy="522" r="347" fill="#9EE2CC" fill-opacity=".07"/>
+<ellipse cx="517" cy="830" rx="246" ry="30" fill="#03464F" fill-opacity=".35"/>
+<path d="M752 620C833 630 864 580 835 553C811 531 785 557 801 578C812 592 828 588 838 582" stroke="#F78D9F" stroke-width="30" stroke-linecap="round"/>
+<path d="M303 433L287 328C285 310 298 300 315 307L408 355Z" fill="#FFBAC1"/>
+<path d="M322 390L315 341L365 369Z" fill="#E87990"/>
+<path d="M622 353L717 308C734 300 747 310 744 330L726 443Z" fill="#FFBAC1"/>
+<path d="M664 371L716 344L708 395Z" fill="#E87990"/>
+<path d="M331 735H424L412 812C411 826 401 833 387 833H359C344 833 335 826 334 812Z" fill="#EF8FA3"/>
+<path d="M605 735H698L695 812C694 826 685 833 670 833H642C628 833 618 826 617 812Z" fill="#EF8FA3"/>
+<path d="M513 342C348 342 242 442 242 584C242 727 342 799 513 799C684 799 784 727 784 584C784 442 678 342 513 342Z" fill="url(#pig)"/>
+<path d="M302 491C324 440 366 412 414 400" stroke="#FFE8DF" stroke-width="18" stroke-linecap="round"/>
+<path d="M454 383C491 375 532 375 570 383" stroke="#BD627A" stroke-width="20" stroke-linecap="round"/>
+<ellipse cx="350" cy="623" rx="37" ry="23" fill="#F58096" fill-opacity=".65"/>
+<ellipse cx="677" cy="623" rx="37" ry="23" fill="#F58096" fill-opacity=".65"/>
+<path d="M378 555V576M646 555V576" stroke="#503D50" stroke-width="24" stroke-linecap="round"/>
+<path d="M399 641C399 587 441 566 512 566C583 566 625 587 625 641C625 694 583 719 512 719C441 719 399 694 399 641Z" fill="#E98298" fill-opacity=".35"/>
+<path d="M399 630C399 579 441 558 512 558C583 558 625 579 625 630C625 681 583 706 512 706C441 706 399 681 399 630Z" fill="#FFEBE0"/>
+<path d="M470 614V639M554 614V639" stroke="#BD6980" stroke-width="23" stroke-linecap="round"/>
+<path d="M488 743C502 754 522 754 536 743" stroke="#99536D" stroke-width="12" stroke-linecap="round"/>
+<circle cx="517" cy="244" r="98" fill="#03464F" fill-opacity=".16"/>
+<circle cx="512" cy="234" r="98" fill="url(#gold)"/>
+<circle cx="512" cy="234" r="77" stroke="#EBA53E" stroke-width="7"/>
+<path d="M507 188C509 183 515 183 518 188L531 213L559 217C565 218 567 224 563 228L542 249L547 277C548 283 543 287 538 284L512 271L487 284C482 287 477 283 478 277L483 249L462 228C458 224 460 218 466 217L494 213Z" fill="#FFF8DC"/>
+<path d="M683 198V234M665 216H701" stroke="#A8E7D0" stroke-width="12" stroke-linecap="round"/>
 </svg>
